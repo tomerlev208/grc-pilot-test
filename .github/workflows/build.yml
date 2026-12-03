@@ -7,4 +7,4 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "synthetic build: nothing is built or tested here"
+      - run: echo "synthetic build nothing is built or tested here"
