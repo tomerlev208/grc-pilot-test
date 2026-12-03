@@ -1,0 +1,4 @@
+# data_origin: synthetic. Nothing here describes a real system or person.
+id,name,owner,classification
+asset-0001,Example service A,alice@example.com,internal
+asset-0002,Example service B,bob@example.com,internal
